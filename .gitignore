@@ -1,0 +1,5 @@
+# Exclude large CST binary result cache (>100 MB GitHub limit) while keeping .cst project & .s10p S-parameters
+CST/stm_lwa_rev3/
+*.log
+*.tmp
+__pycache__/
