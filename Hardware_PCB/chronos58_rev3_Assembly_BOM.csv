@@ -1,0 +1,30 @@
+Designator,Value,Package,MPN,Manufacturer,Description
+J1,50 Ohm SMA,Edge-Launch,132289,Amphenol RF,DC-18 GHz Edge-Launch SMA Jack
+J2,50 Ohm SMA,Edge-Launch,132289,Amphenol RF,DC-18 GHz Edge-Launch SMA Jack
+L_M1,2.7 nH,0402,LQW15AN2N7B00D,Murata,Active L-Match Series Inductor
+C_M1,0.24 pF,0402,GJM1555C1HR24WB01D,Murata,Active L-Match Shunt Capacitor
+L_M2,2.7 nH,0402,LQW15AN2N7B00D,Murata,Active L-Match Series Inductor
+C_M2,0.24 pF,0402,GJM1555C1HR24WB01D,Murata,Active L-Match Shunt Capacitor
+D1,0.2-1.1 pF,Flip-Chip 1411,MAVR-000120-14110P,MACOM,GaAs Hyperabrupt Varactor
+L_RF1,12 nH,0402,0402DC-12NXGRW,Coilcraft,High-SRF >=7 GHz RF Choke
+D2,0.2-1.1 pF,Flip-Chip 1411,MAVR-000120-14110P,MACOM,GaAs Hyperabrupt Varactor
+L_RF2,12 nH,0402,0402DC-12NXGRW,Coilcraft,High-SRF >=7 GHz RF Choke
+D3,0.2-1.1 pF,Flip-Chip 1411,MAVR-000120-14110P,MACOM,GaAs Hyperabrupt Varactor
+L_RF3,12 nH,0402,0402DC-12NXGRW,Coilcraft,High-SRF >=7 GHz RF Choke
+D4,0.2-1.1 pF,Flip-Chip 1411,MAVR-000120-14110P,MACOM,GaAs Hyperabrupt Varactor
+L_RF4,12 nH,0402,0402DC-12NXGRW,Coilcraft,High-SRF >=7 GHz RF Choke
+D5,0.2-1.1 pF,Flip-Chip 1411,MAVR-000120-14110P,MACOM,GaAs Hyperabrupt Varactor
+L_RF5,12 nH,0402,0402DC-12NXGRW,Coilcraft,High-SRF >=7 GHz RF Choke
+D6,0.2-1.1 pF,Flip-Chip 1411,MAVR-000120-14110P,MACOM,GaAs Hyperabrupt Varactor
+L_RF6,12 nH,0402,0402DC-12NXGRW,Coilcraft,High-SRF >=7 GHz RF Choke
+D7,0.2-1.1 pF,Flip-Chip 1411,MAVR-000120-14110P,MACOM,GaAs Hyperabrupt Varactor
+L_RF7,12 nH,0402,0402DC-12NXGRW,Coilcraft,High-SRF >=7 GHz RF Choke
+D8,0.2-1.1 pF,Flip-Chip 1411,MAVR-000120-14110P,MACOM,GaAs Hyperabrupt Varactor
+L_RF8,12 nH,0402,0402DC-12NXGRW,Coilcraft,High-SRF >=7 GHz RF Choke
+U1,AD9959,LFCSP-56,AD9959BCPZ,Analog Devices,4-Ch 500 MSPS DDS (2nd Nyquist 300 MHz)
+U2,THS3491,HSOIC-8,THS3491IDDAR,Texas Instruments,900 MHz High-Speed CFA Buffer
+U3,THS3491,HSOIC-8,THS3491IDDAR,Texas Instruments,900 MHz High-Speed CFA Buffer
+U4,THS3491,HSOIC-8,THS3491IDDAR,Texas Instruments,900 MHz High-Speed CFA Buffer
+U5,THS3491,HSOIC-8,THS3491IDDAR,Texas Instruments,900 MHz High-Speed CFA Buffer
+U6,TPS7A4700,QFN/DFN,TPS7A4700RGWR,TI/ADI,Ultra-Low-Noise LDO (+15V)
+U7,LT3045_3V3,QFN/DFN,LT3045EDD#PBF,TI/ADI,Ultra-Low-Noise LDO (+3V3)

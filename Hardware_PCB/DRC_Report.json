@@ -1,0 +1,5002 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-29T20:39:34+0300",
+    "kicad_version": "9.0.7",
+    "schematic_parity": [],
+    "source": "chronos58_rev3.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of J1 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 125.2
+                    },
+                    "uuid": "2482c41a-82da-44c8-b6e4-f2db38ab17ea"
+                },
+                {
+                    "description": "PTH pad 5 [GND] of J1",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 130.8
+                    },
+                    "uuid": "33e7ad29-a954-4699-a69e-6bafd43197da"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 5 [GND] of J1",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 130.8
+                    },
+                    "uuid": "33e7ad29-a954-4699-a69e-6bafd43197da"
+                },
+                {
+                    "description": "Track [GND] on L1_RF_RO4350B, length 0.5000 mm",
+                    "pos": {
+                        "x": 106.5,
+                        "y": 129.7
+                    },
+                    "uuid": "451c68dc-3c5d-479f-9bfd-a457cf2f1458"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on L1_RF_RO4350B, length 0.7000 mm",
+                    "pos": {
+                        "x": 111.5,
+                        "y": 113.35
+                    },
+                    "uuid": "22dc9ff8-7224-4b2f-9867-8138301e60a1"
+                },
+                {
+                    "description": "Pad 50 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 112.75
+                    },
+                    "uuid": "065197e7-533a-42f4-8381-6e3e9e18f75c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of D1 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 111.5,
+                        "y": 113.35
+                    },
+                    "uuid": "08bd0913-9496-42d4-9aa3-5bf0d914dad8"
+                },
+                {
+                    "description": "Pad 2 [GND] of J1 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 125.2
+                    },
+                    "uuid": "2482c41a-82da-44c8-b6e4-f2db38ab17ea"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 55 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 110.25
+                    },
+                    "uuid": "f5145bec-7fd7-4b0e-9c08-1a14de7ea504"
+                },
+                {
+                    "description": "Pad 56 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 109.75
+                    },
+                    "uuid": "8cded708-e553-4cea-bfb5-b3ffd78473b9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 54 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 110.75
+                    },
+                    "uuid": "32dad74e-6a16-4cf5-9baa-e275ae37d8e0"
+                },
+                {
+                    "description": "Pad 55 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 110.25
+                    },
+                    "uuid": "f5145bec-7fd7-4b0e-9c08-1a14de7ea504"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 53 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 111.25
+                    },
+                    "uuid": "58617afb-ba61-468c-8fa6-63ce25405790"
+                },
+                {
+                    "description": "Pad 54 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 110.75
+                    },
+                    "uuid": "32dad74e-6a16-4cf5-9baa-e275ae37d8e0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 52 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 111.75
+                    },
+                    "uuid": "e154814d-41fb-494a-b5b5-f63021ecca26"
+                },
+                {
+                    "description": "Pad 53 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 111.25
+                    },
+                    "uuid": "58617afb-ba61-468c-8fa6-63ce25405790"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 51 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 112.25
+                    },
+                    "uuid": "95c4717c-6c2a-4529-b4a3-a54ed5a3f12e"
+                },
+                {
+                    "description": "Pad 52 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 111.75
+                    },
+                    "uuid": "e154814d-41fb-494a-b5b5-f63021ecca26"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 50 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 112.75
+                    },
+                    "uuid": "065197e7-533a-42f4-8381-6e3e9e18f75c"
+                },
+                {
+                    "description": "Pad 51 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 112.25
+                    },
+                    "uuid": "95c4717c-6c2a-4529-b4a3-a54ed5a3f12e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 49 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 113.25
+                    },
+                    "uuid": "268afc96-ebd2-40f9-9034-5ac320542126"
+                },
+                {
+                    "description": "Pad 50 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 112.75
+                    },
+                    "uuid": "065197e7-533a-42f4-8381-6e3e9e18f75c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 48 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 113.75
+                    },
+                    "uuid": "296cf25d-559c-4ae1-a222-6cbb40accf0c"
+                },
+                {
+                    "description": "Pad 49 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 113.25
+                    },
+                    "uuid": "268afc96-ebd2-40f9-9034-5ac320542126"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 47 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 114.25
+                    },
+                    "uuid": "54e03d6b-6069-4e4a-a76a-168120377616"
+                },
+                {
+                    "description": "Pad 48 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 113.75
+                    },
+                    "uuid": "296cf25d-559c-4ae1-a222-6cbb40accf0c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 46 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 114.75
+                    },
+                    "uuid": "af6a3bcf-0d78-4de6-b7a6-560c4b03ce2b"
+                },
+                {
+                    "description": "Pad 47 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 114.25
+                    },
+                    "uuid": "54e03d6b-6069-4e4a-a76a-168120377616"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 45 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 115.25
+                    },
+                    "uuid": "fb7d9a7b-acc7-4ec3-9220-9882fa5c5be5"
+                },
+                {
+                    "description": "Pad 46 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 114.75
+                    },
+                    "uuid": "af6a3bcf-0d78-4de6-b7a6-560c4b03ce2b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 44 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 115.75
+                    },
+                    "uuid": "4a36d3a2-7878-4ab7-91a5-b7151319c750"
+                },
+                {
+                    "description": "Pad 45 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 115.25
+                    },
+                    "uuid": "fb7d9a7b-acc7-4ec3-9220-9882fa5c5be5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 44 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 115.75
+                    },
+                    "uuid": "4a36d3a2-7878-4ab7-91a5-b7151319c750"
+                },
+                {
+                    "description": "Pad 42 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.75,
+                        "y": 117.0
+                    },
+                    "uuid": "d93cda3b-c92c-4a70-a77a-025026ea51b0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 41 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 119.25,
+                        "y": 117.0
+                    },
+                    "uuid": "7d1c0178-0a38-4db0-be8f-211af9ae6127"
+                },
+                {
+                    "description": "Pad 42 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.75,
+                        "y": 117.0
+                    },
+                    "uuid": "d93cda3b-c92c-4a70-a77a-025026ea51b0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 41 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 119.25,
+                        "y": 117.0
+                    },
+                    "uuid": "7d1c0178-0a38-4db0-be8f-211af9ae6127"
+                },
+                {
+                    "description": "Pad 40 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 119.75,
+                        "y": 117.0
+                    },
+                    "uuid": "4d62f07e-4d0f-471d-85fd-4428e5579cdc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 39 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 120.25,
+                        "y": 117.0
+                    },
+                    "uuid": "c6c82d82-4551-4a78-86e6-95149a9a656c"
+                },
+                {
+                    "description": "Pad 40 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 119.75,
+                        "y": 117.0
+                    },
+                    "uuid": "4d62f07e-4d0f-471d-85fd-4428e5579cdc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 39 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 120.25,
+                        "y": 117.0
+                    },
+                    "uuid": "c6c82d82-4551-4a78-86e6-95149a9a656c"
+                },
+                {
+                    "description": "Pad 38 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 120.75,
+                        "y": 117.0
+                    },
+                    "uuid": "b0f61c63-d09c-4517-a412-bbdec42c21ba"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 120.75,
+                        "y": 109.0
+                    },
+                    "uuid": "5aefae59-36a1-4eca-8763-f6e39d07613a"
+                },
+                {
+                    "description": "Pad 56 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 109.75
+                    },
+                    "uuid": "8cded708-e553-4cea-bfb5-b3ffd78473b9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 38 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 120.75,
+                        "y": 117.0
+                    },
+                    "uuid": "b0f61c63-d09c-4517-a412-bbdec42c21ba"
+                },
+                {
+                    "description": "Pad 37 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 121.25,
+                        "y": 117.0
+                    },
+                    "uuid": "3c740a36-ff6f-4eb5-9b59-b4e209f24bff"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 121.25,
+                        "y": 109.0
+                    },
+                    "uuid": "91bd1a90-46ba-47aa-9e25-77ea88230458"
+                },
+                {
+                    "description": "Pad 5 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 120.75,
+                        "y": 109.0
+                    },
+                    "uuid": "5aefae59-36a1-4eca-8763-f6e39d07613a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 37 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 121.25,
+                        "y": 117.0
+                    },
+                    "uuid": "3c740a36-ff6f-4eb5-9b59-b4e209f24bff"
+                },
+                {
+                    "description": "Pad 36 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 121.75,
+                        "y": 117.0
+                    },
+                    "uuid": "85bf90eb-2553-46ad-b2c1-29332e94a625"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 121.75,
+                        "y": 109.0
+                    },
+                    "uuid": "4be56ccd-8549-4c8d-b621-8dba1b1aa2f5"
+                },
+                {
+                    "description": "Pad 6 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 121.25,
+                        "y": 109.0
+                    },
+                    "uuid": "91bd1a90-46ba-47aa-9e25-77ea88230458"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 36 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 121.75,
+                        "y": 117.0
+                    },
+                    "uuid": "85bf90eb-2553-46ad-b2c1-29332e94a625"
+                },
+                {
+                    "description": "Pad 35 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 122.25,
+                        "y": 117.0
+                    },
+                    "uuid": "6ff1f166-fba8-4dbc-a86b-ce27b6011b65"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 8 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 122.25,
+                        "y": 109.0
+                    },
+                    "uuid": "15ba95bc-d7e9-484e-9086-2ceb054f483d"
+                },
+                {
+                    "description": "Pad 7 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 121.75,
+                        "y": 109.0
+                    },
+                    "uuid": "4be56ccd-8549-4c8d-b621-8dba1b1aa2f5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 35 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 122.25,
+                        "y": 117.0
+                    },
+                    "uuid": "6ff1f166-fba8-4dbc-a86b-ce27b6011b65"
+                },
+                {
+                    "description": "Pad 34 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 122.75,
+                        "y": 117.0
+                    },
+                    "uuid": "8034cc07-8838-48c4-bb44-290214c1cfe4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 122.75,
+                        "y": 109.0
+                    },
+                    "uuid": "0e6e795a-be5e-400c-a60f-b719b1134369"
+                },
+                {
+                    "description": "Pad 8 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 122.25,
+                        "y": 109.0
+                    },
+                    "uuid": "15ba95bc-d7e9-484e-9086-2ceb054f483d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 34 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 122.75,
+                        "y": 117.0
+                    },
+                    "uuid": "8034cc07-8838-48c4-bb44-290214c1cfe4"
+                },
+                {
+                    "description": "Pad 33 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 123.25,
+                        "y": 117.0
+                    },
+                    "uuid": "506ff821-a4bf-47e1-978b-91efefe21497"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 10 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 123.25,
+                        "y": 109.0
+                    },
+                    "uuid": "52a00926-5a19-4ac4-bfbc-17ba9bd4f885"
+                },
+                {
+                    "description": "Pad 9 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 122.75,
+                        "y": 109.0
+                    },
+                    "uuid": "0e6e795a-be5e-400c-a60f-b719b1134369"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 33 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 123.25,
+                        "y": 117.0
+                    },
+                    "uuid": "506ff821-a4bf-47e1-978b-91efefe21497"
+                },
+                {
+                    "description": "Pad 32 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 123.75,
+                        "y": 117.0
+                    },
+                    "uuid": "96f61f90-4e13-4bcf-926b-6e8fb8479d94"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 11 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 123.75,
+                        "y": 109.0
+                    },
+                    "uuid": "c8fb1535-9d31-4c98-b397-330db66aa713"
+                },
+                {
+                    "description": "Pad 10 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 123.25,
+                        "y": 109.0
+                    },
+                    "uuid": "52a00926-5a19-4ac4-bfbc-17ba9bd4f885"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 32 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 123.75,
+                        "y": 117.0
+                    },
+                    "uuid": "96f61f90-4e13-4bcf-926b-6e8fb8479d94"
+                },
+                {
+                    "description": "Pad 31 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 124.25,
+                        "y": 117.0
+                    },
+                    "uuid": "8a435da6-5111-473f-81dd-cca658c9f7ba"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 12 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 124.25,
+                        "y": 109.0
+                    },
+                    "uuid": "329dfdd6-7382-4d4e-80e6-077c3970d7f0"
+                },
+                {
+                    "description": "Pad 11 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 123.75,
+                        "y": 109.0
+                    },
+                    "uuid": "c8fb1535-9d31-4c98-b397-330db66aa713"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 13 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 124.75,
+                        "y": 109.0
+                    },
+                    "uuid": "aa1a82ae-d3ca-4422-a5c9-dd4c5b39ad53"
+                },
+                {
+                    "description": "Pad 12 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 124.25,
+                        "y": 109.0
+                    },
+                    "uuid": "329dfdd6-7382-4d4e-80e6-077c3970d7f0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 13 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 124.75,
+                        "y": 109.0
+                    },
+                    "uuid": "aa1a82ae-d3ca-4422-a5c9-dd4c5b39ad53"
+                },
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 112.65
+                    },
+                    "uuid": "4189b136-06b6-49f7-99d6-2301818d7ec6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 14 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 125.25,
+                        "y": 109.0
+                    },
+                    "uuid": "c57fc8f8-34ff-4861-b6f6-4d3c82fdd604"
+                },
+                {
+                    "description": "Pad 13 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 124.75,
+                        "y": 109.0
+                    },
+                    "uuid": "aa1a82ae-d3ca-4422-a5c9-dd4c5b39ad53"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on L1_RF_RO4350B, length 0.7000 mm",
+                    "pos": {
+                        "x": 137.5,
+                        "y": 113.35
+                    },
+                    "uuid": "da7c7cf5-86ba-4cfb-9286-8aad9f394ea5"
+                },
+                {
+                    "description": "Pad 14 [GND] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 125.25,
+                        "y": 109.0
+                    },
+                    "uuid": "c57fc8f8-34ff-4861-b6f6-4d3c82fdd604"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 8 [GND] of U2 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 142.1,
+                        "y": 115.5
+                    },
+                    "uuid": "a73405fd-266f-4134-97ae-50f23ffc7a6f"
+                },
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 143.1,
+                        "y": 113.7
+                    },
+                    "uuid": "e9c84ba7-94a7-43e9-82ac-87a879d1d85c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 8 [GND] of U2 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 142.1,
+                        "y": 115.5
+                    },
+                    "uuid": "a73405fd-266f-4134-97ae-50f23ffc7a6f"
+                },
+                {
+                    "description": "Pad 2 [GND] of D3 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 137.5,
+                        "y": 113.35
+                    },
+                    "uuid": "b96fee8a-aa77-44c1-af66-b8d5ba04605e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 143.1,
+                        "y": 112.3
+                    },
+                    "uuid": "cadf5970-a807-49dd-97d1-a6184e4dadfc"
+                },
+                {
+                    "description": "Pad 1 [GND] of U2 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 142.1,
+                        "y": 110.5
+                    },
+                    "uuid": "e016c505-8a03-4932-9148-cdd743c32eeb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 144.9,
+                        "y": 112.3
+                    },
+                    "uuid": "f0a729dc-3409-41d0-952f-a0703b580270"
+                },
+                {
+                    "description": "Pad 4 [GND] of U2 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 145.9,
+                        "y": 110.5
+                    },
+                    "uuid": "fcad88aa-a0f0-4e28-9a89-e0aa5036cb81"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [GND] of U2 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 145.9,
+                        "y": 115.5
+                    },
+                    "uuid": "3c9d2295-f1db-4f9e-a2d1-0a38ed5db9da"
+                },
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 144.9,
+                        "y": 113.7
+                    },
+                    "uuid": "a50ca73a-c192-4bf4-bc47-d05f34d0f3db"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on L1_RF_RO4350B, length 0.7000 mm",
+                    "pos": {
+                        "x": 150.5,
+                        "y": 113.35
+                    },
+                    "uuid": "5e2f5339-1e7b-4bf3-8a73-07962da37be0"
+                },
+                {
+                    "description": "Pad 4 [GND] of U2 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 145.9,
+                        "y": 110.5
+                    },
+                    "uuid": "fcad88aa-a0f0-4e28-9a89-e0aa5036cb81"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on L1_RF_RO4350B, length 0.7000 mm",
+                    "pos": {
+                        "x": 150.5,
+                        "y": 113.35
+                    },
+                    "uuid": "5e2f5339-1e7b-4bf3-8a73-07962da37be0"
+                },
+                {
+                    "description": "Pad 1 [GND] of U3 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 156.1,
+                        "y": 110.5
+                    },
+                    "uuid": "42ab91e2-96fb-48ed-83a7-c72801b3d784"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 157.1,
+                        "y": 112.3
+                    },
+                    "uuid": "17fdf056-35df-46a7-9a61-87f67bccb9c8"
+                },
+                {
+                    "description": "Pad 1 [GND] of U3 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 156.1,
+                        "y": 110.5
+                    },
+                    "uuid": "42ab91e2-96fb-48ed-83a7-c72801b3d784"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 157.1,
+                        "y": 113.7
+                    },
+                    "uuid": "c65f3d88-8d9b-4bc3-9dae-cc99eef0d7c1"
+                },
+                {
+                    "description": "Pad 8 [GND] of U3 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 156.1,
+                        "y": 115.5
+                    },
+                    "uuid": "4396a0c1-34ec-419d-82f8-415a6676764c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 158.9,
+                        "y": 112.3
+                    },
+                    "uuid": "e05e46b5-847c-43f0-ba80-64d42adeb247"
+                },
+                {
+                    "description": "Pad 4 [GND] of U3 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 159.9,
+                        "y": 110.5
+                    },
+                    "uuid": "6a5de858-05ba-4b67-a8c2-80fc6e7c0128"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [GND] of U3 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 159.9,
+                        "y": 115.5
+                    },
+                    "uuid": "1db86a0d-b1cf-486e-8fa6-ff52ec53df2a"
+                },
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 158.9,
+                        "y": 113.7
+                    },
+                    "uuid": "442b6422-a90a-4048-96aa-a5840683a7e9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on L1_RF_RO4350B, length 0.7000 mm",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 113.35
+                    },
+                    "uuid": "3a80a433-922b-4ee3-81ee-122e8de54e26"
+                },
+                {
+                    "description": "Pad 4 [GND] of U3 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 159.9,
+                        "y": 110.5
+                    },
+                    "uuid": "6a5de858-05ba-4b67-a8c2-80fc6e7c0128"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of U4 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 170.1,
+                        "y": 110.5
+                    },
+                    "uuid": "8591957f-2d39-4c98-8c89-b5445659976c"
+                },
+                {
+                    "description": "Track [GND] on L1_RF_RO4350B, length 0.7000 mm",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 113.35
+                    },
+                    "uuid": "3a80a433-922b-4ee3-81ee-122e8de54e26"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 8 [GND] of U4 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 170.1,
+                        "y": 115.5
+                    },
+                    "uuid": "39b6486a-53e4-4014-9551-470fb297d568"
+                },
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 171.1,
+                        "y": 113.7
+                    },
+                    "uuid": "de12c80d-5912-44e3-8430-7de3f5227b1b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 171.1,
+                        "y": 112.3
+                    },
+                    "uuid": "5d357861-65f0-4372-89da-769b1346cc14"
+                },
+                {
+                    "description": "Pad 1 [GND] of U4 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 170.1,
+                        "y": 110.5
+                    },
+                    "uuid": "8591957f-2d39-4c98-8c89-b5445659976c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 172.9,
+                        "y": 113.7
+                    },
+                    "uuid": "6af6a4f5-49fc-402f-a074-16edd3d6ab1f"
+                },
+                {
+                    "description": "Pad 5 [GND] of U4 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 173.9,
+                        "y": 115.5
+                    },
+                    "uuid": "90c459fd-a9ba-49bb-9066-d8d4baf5cc7a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [GND] of U4 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 173.9,
+                        "y": 110.5
+                    },
+                    "uuid": "e4f76058-fd1b-402c-856c-1fab0416c749"
+                },
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 172.9,
+                        "y": 112.3
+                    },
+                    "uuid": "31a21c48-1668-4123-86e2-26fc083195fb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [GND] of U4 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 173.9,
+                        "y": 115.5
+                    },
+                    "uuid": "90c459fd-a9ba-49bb-9066-d8d4baf5cc7a"
+                },
+                {
+                    "description": "Pad 2 [GND] of D6 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 176.5,
+                        "y": 113.35
+                    },
+                    "uuid": "46242ac4-f063-4ffa-a196-0b4e72326734"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [GND] of U5 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 184.1,
+                        "y": 110.5
+                    },
+                    "uuid": "b1812916-3162-4561-97ff-041d2d79c0ed"
+                },
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 185.1,
+                        "y": 112.3
+                    },
+                    "uuid": "f161e51b-3535-4ed7-87a3-436c26423a2b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 8 [GND] of U5 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 184.1,
+                        "y": 115.5
+                    },
+                    "uuid": "ef92af6a-ed12-4cae-aae8-df9d042d789c"
+                },
+                {
+                    "description": "Pad 2 [GND] of D6 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 176.5,
+                        "y": 113.35
+                    },
+                    "uuid": "46242ac4-f063-4ffa-a196-0b4e72326734"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 185.1,
+                        "y": 113.7
+                    },
+                    "uuid": "e598f422-782b-4d6a-bf88-75e6eac7662c"
+                },
+                {
+                    "description": "Pad 8 [GND] of U5 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 184.1,
+                        "y": 115.5
+                    },
+                    "uuid": "ef92af6a-ed12-4cae-aae8-df9d042d789c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 186.9,
+                        "y": 112.3
+                    },
+                    "uuid": "2786f89b-e8b8-4f77-ac41-84309b8b596f"
+                },
+                {
+                    "description": "Pad 4 [GND] of U5 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 187.9,
+                        "y": 110.5
+                    },
+                    "uuid": "b066c4e4-6c7b-4d9b-925d-c1ec894e82c6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 186.9,
+                        "y": 113.0
+                    },
+                    "uuid": "b3fc4d4e-0e3b-4d71-b4e9-6b94f1bc615c"
+                },
+                {
+                    "description": "Pad 2 [GND] of D7 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 189.5,
+                        "y": 113.35
+                    },
+                    "uuid": "1fa3e064-d0dd-4c7a-a28a-30814bca3050"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 186.9,
+                        "y": 113.7
+                    },
+                    "uuid": "2d39a496-378e-4879-a3d4-c1e7849f4993"
+                },
+                {
+                    "description": "Pad 5 [GND] of U5 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 187.9,
+                        "y": 115.5
+                    },
+                    "uuid": "6b16da39-c34d-4770-bede-64aadc059fcc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of U6 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 110.0
+                    },
+                    "uuid": "d6c92ba6-e562-47ab-a8dd-88aaa72ac213"
+                },
+                {
+                    "description": "Track [GND] on L1_RF_RO4350B, length 0.7000 mm",
+                    "pos": {
+                        "x": 189.5,
+                        "y": 113.35
+                    },
+                    "uuid": "420e63dc-d4a2-451f-b4cc-8e2b45a34b4a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of U7 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 118.0
+                    },
+                    "uuid": "3983be8d-6a36-4288-b931-01aa9810dcc9"
+                },
+                {
+                    "description": "Pad 2 [GND] of D8 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 202.5,
+                        "y": 113.35
+                    },
+                    "uuid": "a87f0092-f49a-4650-ab5a-5e9efa61597b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [GND] on L1_RF_RO4350B, length 0.7000 mm",
+                    "pos": {
+                        "x": 202.5,
+                        "y": 113.35
+                    },
+                    "uuid": "06f06ed0-36cc-4a26-8cbd-bd625bd75a22"
+                },
+                {
+                    "description": "Pad 2 [GND] of U6 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 110.0
+                    },
+                    "uuid": "d6c92ba6-e562-47ab-a8dd-88aaa72ac213"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C_M2 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 207.5,
+                        "y": 129.7
+                    },
+                    "uuid": "1ec75b09-5735-4e9d-80be-3aa4da21879e"
+                },
+                {
+                    "description": "Pad 2 [GND] of U7 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 118.0
+                    },
+                    "uuid": "3983be8d-6a36-4288-b931-01aa9810dcc9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 207.5,
+                        "y": 130.2
+                    },
+                    "uuid": "7b9d15f8-c12f-4c58-a3f4-9dbdfad33cd1"
+                },
+                {
+                    "description": "Pad 3 [GND] of J2 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 212.0,
+                        "y": 130.8
+                    },
+                    "uuid": "d7cd3167-c4f4-4efb-95e6-defa8d6d851f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [GND] of J2 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 212.0,
+                        "y": 130.8
+                    },
+                    "uuid": "d7cd3167-c4f4-4efb-95e6-defa8d6d851f"
+                },
+                {
+                    "description": "Pad 2 [GND] of J2 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 212.0,
+                        "y": 125.2
+                    },
+                    "uuid": "7052e235-fdcc-4db8-b5f9-8911ea8cd83a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 1.5500 mm",
+                    "pos": {
+                        "x": 111.5,
+                        "y": 128.0
+                    },
+                    "uuid": "c9189dbd-692e-4c3c-b847-747338c62add"
+                },
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 0.1000 mm",
+                    "pos": {
+                        "x": 111.5,
+                        "y": 114.25
+                    },
+                    "uuid": "1569162e-da85-40b8-a7cc-8eb4ec11ea9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 1.5500 mm",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 128.0
+                    },
+                    "uuid": "e921f62a-f7f5-4e5a-98bb-29fa173a4bcd"
+                },
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 0.1000 mm",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 114.25
+                    },
+                    "uuid": "6a51fbe0-1c8f-4a8d-8838-89f8147722bd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 1.5500 mm",
+                    "pos": {
+                        "x": 137.5,
+                        "y": 128.0
+                    },
+                    "uuid": "94f0506c-7b79-4054-aaca-a481ba1942ae"
+                },
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 0.1000 mm",
+                    "pos": {
+                        "x": 137.5,
+                        "y": 114.25
+                    },
+                    "uuid": "c5596905-c727-4477-b565-5166edcd48af"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 0.1000 mm",
+                    "pos": {
+                        "x": 150.5,
+                        "y": 114.25
+                    },
+                    "uuid": "38a509ef-8d03-4925-856f-8f107d9e17cd"
+                },
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 1.5500 mm",
+                    "pos": {
+                        "x": 150.5,
+                        "y": 128.0
+                    },
+                    "uuid": "df1e883e-6403-4a7c-8b21-598888d66150"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 1.5500 mm",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 128.0
+                    },
+                    "uuid": "65e4e961-e502-4a5a-9f75-314104debfcf"
+                },
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 0.1000 mm",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 114.25
+                    },
+                    "uuid": "c4115438-d72e-430a-8780-31607c11b43a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 1.5500 mm",
+                    "pos": {
+                        "x": 176.5,
+                        "y": 128.0
+                    },
+                    "uuid": "bd59359a-18b5-4196-902a-362ef2f5fe53"
+                },
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 0.1000 mm",
+                    "pos": {
+                        "x": 176.5,
+                        "y": 114.25
+                    },
+                    "uuid": "d174af29-babd-4d14-bc6a-9718790a79ab"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 1.5500 mm",
+                    "pos": {
+                        "x": 189.5,
+                        "y": 128.0
+                    },
+                    "uuid": "78cabf2c-1812-4484-957e-abed84341a16"
+                },
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 0.1000 mm",
+                    "pos": {
+                        "x": 189.5,
+                        "y": 114.25
+                    },
+                    "uuid": "bc2df959-30d7-4bc0-9df5-27f7885ffc02"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 0.1000 mm",
+                    "pos": {
+                        "x": 202.5,
+                        "y": 114.25
+                    },
+                    "uuid": "0204490d-baac-4d2a-803a-c36fec6242b6"
+                },
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 1.5500 mm",
+                    "pos": {
+                        "x": 202.5,
+                        "y": 128.0
+                    },
+                    "uuid": "b53d82e3-1e69-4358-83ab-38a1ad0fd810"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [PUMP_0DEG] of U2 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 143.365,
+                        "y": 110.5
+                    },
+                    "uuid": "624190bf-2764-4292-b9fb-38dc972fd7dd"
+                },
+                {
+                    "description": "Pad 15 [PUMP_0DEG] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 109.75
+                    },
+                    "uuid": "94a96f52-27d6-4106-9449-2de1589340c4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [PUMP_0DEG] of U2 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 144.635,
+                        "y": 110.5
+                    },
+                    "uuid": "864f0781-43d1-448e-9f6f-0d64121552fc"
+                },
+                {
+                    "description": "Pad 2 [PUMP_0DEG] of U2 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 143.365,
+                        "y": 110.5
+                    },
+                    "uuid": "624190bf-2764-4292-b9fb-38dc972fd7dd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [PUMP_0DEG] of U2 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 144.635,
+                        "y": 115.5
+                    },
+                    "uuid": "b3916041-5a5f-4914-89ba-d2ccc3d5e5dc"
+                },
+                {
+                    "description": "Pad 3 [PUMP_0DEG] of U2 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 144.635,
+                        "y": 110.5
+                    },
+                    "uuid": "864f0781-43d1-448e-9f6f-0d64121552fc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [PUMP_0DEG] of U2 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 144.635,
+                        "y": 115.5
+                    },
+                    "uuid": "b3916041-5a5f-4914-89ba-d2ccc3d5e5dc"
+                },
+                {
+                    "description": "Pad 2 [PUMP_0DEG] of L_RF5 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 137.15
+                    },
+                    "uuid": "049d57cf-c2b8-4090-baa9-7f7c0c765b82"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 16 [PUMP_90DEG] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 110.25
+                    },
+                    "uuid": "adcb91c7-16be-49fc-8f52-c9eddbc6744f"
+                },
+                {
+                    "description": "Track [PUMP_90DEG] on L1_RF_RO4350B, length 0.8000 mm",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 137.15
+                    },
+                    "uuid": "15acb08e-ddeb-4f14-a661-e5e2fe467a3c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [PUMP_90DEG] of U3 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 158.635,
+                        "y": 110.5
+                    },
+                    "uuid": "348566c5-ab66-47d7-be95-330ab6a69aa4"
+                },
+                {
+                    "description": "Pad 2 [PUMP_90DEG] of U3 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 157.365,
+                        "y": 110.5
+                    },
+                    "uuid": "fb031ec5-5c3c-43ca-b113-f0ac18575262"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [PUMP_90DEG] of U3 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 158.635,
+                        "y": 115.5
+                    },
+                    "uuid": "ed145363-c540-454f-9afe-ef3e3b4d34c9"
+                },
+                {
+                    "description": "Pad 3 [PUMP_90DEG] of U3 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 158.635,
+                        "y": 110.5
+                    },
+                    "uuid": "348566c5-ab66-47d7-be95-330ab6a69aa4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [PUMP_90DEG] of L_RF6 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 176.5,
+                        "y": 137.15
+                    },
+                    "uuid": "05cb606b-b01a-45f1-8030-77c6c4a459ed"
+                },
+                {
+                    "description": "Pad 6 [PUMP_90DEG] of U3 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 158.635,
+                        "y": 115.5
+                    },
+                    "uuid": "ed145363-c540-454f-9afe-ef3e3b4d34c9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [PUMP_180DEG] of L_RF3 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 137.5,
+                        "y": 137.15
+                    },
+                    "uuid": "013ff6e0-4198-457d-8241-53c06f3e899c"
+                },
+                {
+                    "description": "Pad 17 [PUMP_180DEG] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 110.75
+                    },
+                    "uuid": "941a1701-711e-442c-9c93-e3fd8aa824f4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [PUMP_180DEG] of U4 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 172.635,
+                        "y": 110.5
+                    },
+                    "uuid": "c070bce7-8f61-4115-bcb9-0e3ea11e2c11"
+                },
+                {
+                    "description": "Pad 2 [PUMP_180DEG] of U4 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 171.365,
+                        "y": 110.5
+                    },
+                    "uuid": "9bc9c5db-fb12-4b0d-a298-e1c4d0932c92"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [PUMP_180DEG] of U4 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 172.635,
+                        "y": 110.5
+                    },
+                    "uuid": "c070bce7-8f61-4115-bcb9-0e3ea11e2c11"
+                },
+                {
+                    "description": "Pad 6 [PUMP_180DEG] of U4 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 172.635,
+                        "y": 115.5
+                    },
+                    "uuid": "c23ee0bc-01b0-49a0-a09d-8b5b8eb6bdc0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [PUMP_180DEG] of U4 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 172.635,
+                        "y": 115.5
+                    },
+                    "uuid": "c23ee0bc-01b0-49a0-a09d-8b5b8eb6bdc0"
+                },
+                {
+                    "description": "Track [PUMP_180DEG] on L1_RF_RO4350B, length 0.8000 mm",
+                    "pos": {
+                        "x": 189.5,
+                        "y": 137.15
+                    },
+                    "uuid": "a296c10d-a16b-4e91-9589-ddf56b92a452"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [PUMP_270DEG] on L1_RF_RO4350B, length 0.8000 mm",
+                    "pos": {
+                        "x": 150.5,
+                        "y": 137.15
+                    },
+                    "uuid": "01a077fa-7fb4-4644-b768-a35f0a1d1dd9"
+                },
+                {
+                    "description": "Pad 18 [PUMP_270DEG] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 111.25
+                    },
+                    "uuid": "556713b8-6246-4465-b7b4-1472bea88ef3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [PUMP_270DEG] of U5 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 186.635,
+                        "y": 110.5
+                    },
+                    "uuid": "327a32a8-d773-40b9-8820-68839aeab08f"
+                },
+                {
+                    "description": "Pad 2 [PUMP_270DEG] of U5 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 185.365,
+                        "y": 110.5
+                    },
+                    "uuid": "e19f14bc-86d1-40b5-a1f7-eb7b4338a68f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [PUMP_270DEG] of U5 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 186.635,
+                        "y": 115.5
+                    },
+                    "uuid": "3cba851b-38b5-496e-b293-252bdea80485"
+                },
+                {
+                    "description": "Pad 3 [PUMP_270DEG] of U5 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 186.635,
+                        "y": 110.5
+                    },
+                    "uuid": "327a32a8-d773-40b9-8820-68839aeab08f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [PUMP_270DEG] of L_RF8 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 202.5,
+                        "y": 137.15
+                    },
+                    "uuid": "9799977a-50b9-48bf-bf3a-846d9993459b"
+                },
+                {
+                    "description": "Pad 6 [PUMP_270DEG] of U5 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 186.635,
+                        "y": 115.5
+                    },
+                    "uuid": "3cba851b-38b5-496e-b293-252bdea80485"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [+15V] of U2 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 143.365,
+                        "y": 115.5
+                    },
+                    "uuid": "c1b43288-376c-402d-adf6-d7a163745166"
+                },
+                {
+                    "description": "Pad 7 [+15V] of U3 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 157.365,
+                        "y": 115.5
+                    },
+                    "uuid": "1e8237ae-8954-4816-a4b9-9c6cf313f0ed"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [+15V] of U3 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 157.365,
+                        "y": 115.5
+                    },
+                    "uuid": "1e8237ae-8954-4816-a4b9-9c6cf313f0ed"
+                },
+                {
+                    "description": "Pad 7 [+15V] of U4 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 171.365,
+                        "y": 115.5
+                    },
+                    "uuid": "859c5886-bf69-4d3c-8300-ee0024d48fca"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 7 [+15V] of U4 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 171.365,
+                        "y": 115.5
+                    },
+                    "uuid": "859c5886-bf69-4d3c-8300-ee0024d48fca"
+                },
+                {
+                    "description": "Pad 7 [+15V] of U5 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 185.365,
+                        "y": 115.5
+                    },
+                    "uuid": "0eecdb5a-7f97-48b6-b6fd-cb4d955d8807"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [+15V] of U6 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 198.5,
+                        "y": 110.0
+                    },
+                    "uuid": "94b4a324-d91b-4fb1-9175-db9bfebaffe7"
+                },
+                {
+                    "description": "Pad 7 [+15V] of U5 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 185.365,
+                        "y": 115.5
+                    },
+                    "uuid": "0eecdb5a-7f97-48b6-b6fd-cb4d955d8807"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [+15V] of U6 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 201.5,
+                        "y": 110.0
+                    },
+                    "uuid": "d7b7bfd7-ce42-43cf-b7c4-6b8c4c0da51d"
+                },
+                {
+                    "description": "Pad 1 [+15V] of U6 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 198.5,
+                        "y": 110.0
+                    },
+                    "uuid": "94b4a324-d91b-4fb1-9175-db9bfebaffe7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 19 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 111.75
+                    },
+                    "uuid": "0a81dcdc-4c15-4933-9926-ef65d30a822d"
+                },
+                {
+                    "description": "Pad 20 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 112.25
+                    },
+                    "uuid": "52b73b9b-9ab7-438f-9294-65f8b5eae966"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 20 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 112.25
+                    },
+                    "uuid": "52b73b9b-9ab7-438f-9294-65f8b5eae966"
+                },
+                {
+                    "description": "Pad 21 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 112.75
+                    },
+                    "uuid": "fa15deed-1ff1-48a1-b490-92b04d1daddb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 21 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 112.75
+                    },
+                    "uuid": "fa15deed-1ff1-48a1-b490-92b04d1daddb"
+                },
+                {
+                    "description": "Pad 22 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 113.25
+                    },
+                    "uuid": "1ef475e8-e554-41a0-96bb-54f7eb7503d6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 22 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 113.25
+                    },
+                    "uuid": "1ef475e8-e554-41a0-96bb-54f7eb7503d6"
+                },
+                {
+                    "description": "Pad 23 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 113.75
+                    },
+                    "uuid": "6b1df3f1-e610-4104-a29e-026eb9c41d51"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 23 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 113.75
+                    },
+                    "uuid": "6b1df3f1-e610-4104-a29e-026eb9c41d51"
+                },
+                {
+                    "description": "Pad 24 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 114.25
+                    },
+                    "uuid": "a047c404-9a1c-4a23-bf84-ff38fd173507"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 24 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 114.25
+                    },
+                    "uuid": "a047c404-9a1c-4a23-bf84-ff38fd173507"
+                },
+                {
+                    "description": "Pad 25 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 114.75
+                    },
+                    "uuid": "36f04379-7d3a-4bfc-a5ff-b7de2e15f41f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 25 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 114.75
+                    },
+                    "uuid": "36f04379-7d3a-4bfc-a5ff-b7de2e15f41f"
+                },
+                {
+                    "description": "Pad 26 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 115.25
+                    },
+                    "uuid": "74d29135-b471-42da-a568-a8128494e4ef"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 26 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 115.25
+                    },
+                    "uuid": "74d29135-b471-42da-a568-a8128494e4ef"
+                },
+                {
+                    "description": "Pad 27 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 115.75
+                    },
+                    "uuid": "4fb426ae-512f-471d-8562-ce480dd8be04"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 27 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 115.75
+                    },
+                    "uuid": "4fb426ae-512f-471d-8562-ce480dd8be04"
+                },
+                {
+                    "description": "Pad 28 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 116.25
+                    },
+                    "uuid": "97fd15ee-6c60-41ad-8969-f3f3e626da5c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 28 [+3V3] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 116.25
+                    },
+                    "uuid": "97fd15ee-6c60-41ad-8969-f3f3e626da5c"
+                },
+                {
+                    "description": "Pad 1 [+3V3] of U7 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 198.5,
+                        "y": 118.0
+                    },
+                    "uuid": "d2752f45-4616-4490-80e6-70061d13af27"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] of U7 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 198.5,
+                        "y": 118.0
+                    },
+                    "uuid": "d2752f45-4616-4490-80e6-70061d13af27"
+                },
+                {
+                    "description": "Pad 3 [+3V3] of U7 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 201.5,
+                        "y": 118.0
+                    },
+                    "uuid": "c36e4e4c-225f-4eb7-9df4-4cb6338bcb67"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [+1V8] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 118.75,
+                        "y": 109.0
+                    },
+                    "uuid": "9a18fb28-e563-4287-8c8f-0c0b292addf4"
+                },
+                {
+                    "description": "Pad 2 [+1V8] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 119.25,
+                        "y": 109.0
+                    },
+                    "uuid": "f4c9b1ac-41aa-407e-9e2e-980e8b7d8c5f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [+1V8] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 119.25,
+                        "y": 109.0
+                    },
+                    "uuid": "f4c9b1ac-41aa-407e-9e2e-980e8b7d8c5f"
+                },
+                {
+                    "description": "Pad 3 [+1V8] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 119.75,
+                        "y": 109.0
+                    },
+                    "uuid": "a03d21c2-e1d1-4231-a446-a83ae299625f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [+1V8] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 119.75,
+                        "y": 109.0
+                    },
+                    "uuid": "a03d21c2-e1d1-4231-a446-a83ae299625f"
+                },
+                {
+                    "description": "Pad 4 [+1V8] of U1 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 120.25,
+                        "y": 109.0
+                    },
+                    "uuid": "97b56eb6-1d6a-4505-bd07-e4842b2453d9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Items shorting two nets (nets RF_IN and RF_MAIN)",
+            "items": [
+                {
+                    "description": "Track [RF_IN] on L1_RF_RO4350B, length 3.0000 mm",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 128.0
+                    },
+                    "uuid": "1f1b6b61-ae2e-4530-bd6b-5642ee966165"
+                },
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 0.5000 mm",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 128.0
+                    },
+                    "uuid": "6a42fd01-7de6-4b0a-827b-fc481273948b"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Clearance violation (netclass 'Default' clearance 0.2000 mm; actual 0.1650 mm)",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 0.5000 mm",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 128.0
+                    },
+                    "uuid": "6a42fd01-7de6-4b0a-827b-fc481273948b"
+                },
+                {
+                    "description": "Pad 1 [RF_IN] of L_M1 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 128.0
+                    },
+                    "uuid": "c37eb6ed-3f2c-40c1-8d89-07ac4915b56b"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Items shorting two nets (nets RF_MAIN and RF_OUT)",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 102.0000 mm",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 128.0
+                    },
+                    "uuid": "1f6d28f9-c65c-47fb-9750-74925637dd2b"
+                },
+                {
+                    "description": "Track [RF_OUT] on L1_RF_RO4350B, length 3.0000 mm",
+                    "pos": {
+                        "x": 209.0,
+                        "y": 128.0
+                    },
+                    "uuid": "e8ceeea4-0614-48cd-b7f1-baad868e2e07"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets RF_MAIN and RF_OUT)",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 0.5000 mm",
+                    "pos": {
+                        "x": 207.5,
+                        "y": 128.0
+                    },
+                    "uuid": "4acb8979-0e71-4abe-99a2-49df37bba9b7"
+                },
+                {
+                    "description": "Track [RF_OUT] on L1_RF_RO4350B, length 3.0000 mm",
+                    "pos": {
+                        "x": 209.0,
+                        "y": 128.0
+                    },
+                    "uuid": "e8ceeea4-0614-48cd-b7f1-baad868e2e07"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets RF_IN and RF_MAIN)",
+            "items": [
+                {
+                    "description": "Track [RF_IN] on L1_RF_RO4350B, length 3.0000 mm",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 128.0
+                    },
+                    "uuid": "1f1b6b61-ae2e-4530-bd6b-5642ee966165"
+                },
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 102.0000 mm",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 128.0
+                    },
+                    "uuid": "1f6d28f9-c65c-47fb-9750-74925637dd2b"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets +15V and GND)",
+            "items": [
+                {
+                    "description": "Pad 1 [+15V] of U6 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 198.5,
+                        "y": 110.0
+                    },
+                    "uuid": "94b4a324-d91b-4fb1-9175-db9bfebaffe7"
+                },
+                {
+                    "description": "Pad 2 [GND] of U6 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 110.0
+                    },
+                    "uuid": "d6c92ba6-e562-47ab-a8dd-88aaa72ac213"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets GND and +15V)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of U6 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 110.0
+                    },
+                    "uuid": "d6c92ba6-e562-47ab-a8dd-88aaa72ac213"
+                },
+                {
+                    "description": "Pad 3 [+15V] of U6 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 201.5,
+                        "y": 110.0
+                    },
+                    "uuid": "d7b7bfd7-ce42-43cf-b7c4-6b8c4c0da51d"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets +3V3 and GND)",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] of U7 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 198.5,
+                        "y": 118.0
+                    },
+                    "uuid": "d2752f45-4616-4490-80e6-70061d13af27"
+                },
+                {
+                    "description": "Pad 2 [GND] of U7 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 118.0
+                    },
+                    "uuid": "3983be8d-6a36-4288-b931-01aa9810dcc9"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Items shorting two nets (nets GND and +3V3)",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of U7 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 118.0
+                    },
+                    "uuid": "3983be8d-6a36-4288-b931-01aa9810dcc9"
+                },
+                {
+                    "description": "Pad 3 [+3V3] of U7 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 201.5,
+                        "y": 118.0
+                    },
+                    "uuid": "c36e4e4c-225f-4eb7-9df4-4cb6338bcb67"
+                }
+            ],
+            "severity": "error",
+            "type": "shorting_items"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 100.0
+                    },
+                    "uuid": "ae2abef1-2342-4dec-b28a-4d0fb23b850d"
+                },
+                {
+                    "description": "Pad 2 [GND] of J1 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 125.2
+                    },
+                    "uuid": "2482c41a-82da-44c8-b6e4-f2db38ab17ea"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 100.0
+                    },
+                    "uuid": "ae2abef1-2342-4dec-b28a-4d0fb23b850d"
+                },
+                {
+                    "description": "Pad 3 [GND] of J1 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 130.8
+                    },
+                    "uuid": "c35b2c1c-43ae-469b-a4e6-e1cabd4ced21"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 100.0
+                    },
+                    "uuid": "ae2abef1-2342-4dec-b28a-4d0fb23b850d"
+                },
+                {
+                    "description": "Pad 2 [GND] of J2 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 212.0,
+                        "y": 125.2
+                    },
+                    "uuid": "7052e235-fdcc-4db8-b5f9-8911ea8cd83a"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Board edge clearance violation (board setup constraints edge clearance 0.5000 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 100.0
+                    },
+                    "uuid": "ae2abef1-2342-4dec-b28a-4d0fb23b850d"
+                },
+                {
+                    "description": "Pad 3 [GND] of J2 on L1_RF_RO4350B",
+                    "pos": {
+                        "x": 212.0,
+                        "y": 130.8
+                    },
+                    "uuid": "d7cd3167-c4f4-4efb-95e6-defa8d6d851f"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [+15V] of U6 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 198.5,
+                        "y": 110.0
+                    },
+                    "uuid": "94b4a324-d91b-4fb1-9175-db9bfebaffe7"
+                },
+                {
+                    "description": "Pad 2 [GND] of U6 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 110.0
+                    },
+                    "uuid": "d6c92ba6-e562-47ab-a8dd-88aaa72ac213"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of U6 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 110.0
+                    },
+                    "uuid": "d6c92ba6-e562-47ab-a8dd-88aaa72ac213"
+                },
+                {
+                    "description": "Pad 3 [+15V] of U6 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 201.5,
+                        "y": 110.0
+                    },
+                    "uuid": "d7b7bfd7-ce42-43cf-b7c4-6b8c4c0da51d"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 1 [+3V3] of U7 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 198.5,
+                        "y": 118.0
+                    },
+                    "uuid": "d2752f45-4616-4490-80e6-70061d13af27"
+                },
+                {
+                    "description": "Pad 2 [GND] of U7 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 118.0
+                    },
+                    "uuid": "3983be8d-6a36-4288-b931-01aa9810dcc9"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Rear solder mask aperture bridges items with different nets",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of U7 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 118.0
+                    },
+                    "uuid": "3983be8d-6a36-4288-b931-01aa9810dcc9"
+                },
+                {
+                    "description": "Pad 3 [+3V3] of U7 on L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 201.5,
+                        "y": 118.0
+                    },
+                    "uuid": "c36e4e4c-225f-4eb7-9df4-4cb6338bcb67"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 106.5,
+                        "y": 130.2
+                    },
+                    "uuid": "25f85e17-079a-47a3-9977-64eed4ec124c"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 207.5,
+                        "y": 130.2
+                    },
+                    "uuid": "7b9d15f8-c12f-4c58-a3f4-9dbdfad33cd1"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 1.5500 mm",
+                    "pos": {
+                        "x": 111.5,
+                        "y": 128.0
+                    },
+                    "uuid": "c9189dbd-692e-4c3c-b847-747338c62add"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 111.5,
+                        "y": 112.65
+                    },
+                    "uuid": "a1b324cd-c5c4-48b1-bfbe-64767cf31498"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 1.5500 mm",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 128.0
+                    },
+                    "uuid": "e921f62a-f7f5-4e5a-98bb-29fa173a4bcd"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 1.5500 mm",
+                    "pos": {
+                        "x": 137.5,
+                        "y": 128.0
+                    },
+                    "uuid": "94f0506c-7b79-4054-aaca-a481ba1942ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 137.5,
+                        "y": 112.65
+                    },
+                    "uuid": "e507dc74-1821-43cf-82ab-5dee539688df"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 1.5500 mm",
+                    "pos": {
+                        "x": 150.5,
+                        "y": 128.0
+                    },
+                    "uuid": "df1e883e-6403-4a7c-8b21-598888d66150"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 150.5,
+                        "y": 112.65
+                    },
+                    "uuid": "8d58f714-f77f-4514-aef9-9945e8845fa3"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 1.5500 mm",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 128.0
+                    },
+                    "uuid": "65e4e961-e502-4a5a-9f75-314104debfcf"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 112.65
+                    },
+                    "uuid": "6933e374-4f38-4e90-856b-9cebf2cafbbe"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 1.5500 mm",
+                    "pos": {
+                        "x": 176.5,
+                        "y": 128.0
+                    },
+                    "uuid": "bd59359a-18b5-4196-902a-362ef2f5fe53"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 176.5,
+                        "y": 112.65
+                    },
+                    "uuid": "624300e5-743f-4494-bb15-73128b478c35"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 1.5500 mm",
+                    "pos": {
+                        "x": 189.5,
+                        "y": 128.0
+                    },
+                    "uuid": "78cabf2c-1812-4484-957e-abed84341a16"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 189.5,
+                        "y": 112.65
+                    },
+                    "uuid": "93e6f8ea-7788-4b45-baeb-cffc6372beee"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [RF_MAIN] on L1_RF_RO4350B, length 1.5500 mm",
+                    "pos": {
+                        "x": 202.5,
+                        "y": 128.0
+                    },
+                    "uuid": "b53d82e3-1e69-4358-83ab-38a1ad0fd810"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 202.5,
+                        "y": 112.65
+                    },
+                    "uuid": "16cb5302-c360-405a-ae26-6aa930b4726d"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 143.1,
+                        "y": 112.3
+                    },
+                    "uuid": "cadf5970-a807-49dd-97d1-a6184e4dadfc"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 143.1,
+                        "y": 113.0
+                    },
+                    "uuid": "74eeb16c-d85e-4656-bbda-280634a85dc7"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 143.1,
+                        "y": 113.7
+                    },
+                    "uuid": "e9c84ba7-94a7-43e9-82ac-87a879d1d85c"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 112.3
+                    },
+                    "uuid": "6ee89696-1c13-43b2-ab8e-6eed75a9f1db"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 113.0
+                    },
+                    "uuid": "eb3c9c66-5b28-4645-92d3-23209ef05492"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 113.7
+                    },
+                    "uuid": "9ceef154-082a-4f78-8ebe-bc86177642e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 144.9,
+                        "y": 112.3
+                    },
+                    "uuid": "f0a729dc-3409-41d0-952f-a0703b580270"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 144.9,
+                        "y": 113.0
+                    },
+                    "uuid": "bba3bfb3-f1e3-40ee-99ba-1331eec67985"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 144.9,
+                        "y": 113.7
+                    },
+                    "uuid": "a50ca73a-c192-4bf4-bc47-d05f34d0f3db"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 157.1,
+                        "y": 112.3
+                    },
+                    "uuid": "17fdf056-35df-46a7-9a61-87f67bccb9c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 157.1,
+                        "y": 113.0
+                    },
+                    "uuid": "c6513821-a119-44ce-8e42-e04377486af4"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 157.1,
+                        "y": 113.7
+                    },
+                    "uuid": "c65f3d88-8d9b-4bc3-9dae-cc99eef0d7c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 158.0,
+                        "y": 112.3
+                    },
+                    "uuid": "b0339d0e-d1cb-4aa2-814e-7f799473b26f"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 158.0,
+                        "y": 113.0
+                    },
+                    "uuid": "1b9f871a-b628-4567-b334-288b51e52dbf"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 158.0,
+                        "y": 113.7
+                    },
+                    "uuid": "eba1ad34-fb92-4074-96aa-b69dd34cbd8f"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 158.9,
+                        "y": 112.3
+                    },
+                    "uuid": "e05e46b5-847c-43f0-ba80-64d42adeb247"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 158.9,
+                        "y": 113.0
+                    },
+                    "uuid": "693f8390-6860-42a4-8708-c492aad4be65"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 158.9,
+                        "y": 113.7
+                    },
+                    "uuid": "442b6422-a90a-4048-96aa-a5840683a7e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 171.1,
+                        "y": 112.3
+                    },
+                    "uuid": "5d357861-65f0-4372-89da-769b1346cc14"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 171.1,
+                        "y": 113.0
+                    },
+                    "uuid": "2fa9c29d-0790-40af-ac0b-7d9e671d524d"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 171.1,
+                        "y": 113.7
+                    },
+                    "uuid": "de12c80d-5912-44e3-8430-7de3f5227b1b"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 172.0,
+                        "y": 112.3
+                    },
+                    "uuid": "5c5a4b2b-3a96-455f-925c-285e6ddfee35"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 172.0,
+                        "y": 113.0
+                    },
+                    "uuid": "2640f1b6-b107-4e78-a94e-5696ccc65697"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 172.0,
+                        "y": 113.7
+                    },
+                    "uuid": "aa05e6a3-4ea2-4102-a3fa-ac2703f1047f"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 172.9,
+                        "y": 112.3
+                    },
+                    "uuid": "31a21c48-1668-4123-86e2-26fc083195fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 172.9,
+                        "y": 113.0
+                    },
+                    "uuid": "7f45ff0d-194d-489f-85fe-f8bf62c2d285"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 172.9,
+                        "y": 113.7
+                    },
+                    "uuid": "6af6a4f5-49fc-402f-a074-16edd3d6ab1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 185.1,
+                        "y": 112.3
+                    },
+                    "uuid": "f161e51b-3535-4ed7-87a3-436c26423a2b"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 185.1,
+                        "y": 113.0
+                    },
+                    "uuid": "eeed425a-320a-443c-9869-018d7beba49e"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 185.1,
+                        "y": 113.7
+                    },
+                    "uuid": "e598f422-782b-4d6a-bf88-75e6eac7662c"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 186.0,
+                        "y": 112.3
+                    },
+                    "uuid": "a8c51697-f606-43d2-a6e7-1a951e91df18"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 186.0,
+                        "y": 113.0
+                    },
+                    "uuid": "11e2c5e9-dbb4-4ab2-b28f-c2b836f38030"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 186.0,
+                        "y": 113.7
+                    },
+                    "uuid": "199f5634-b815-4cb5-b27c-0c4a63f0a684"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 186.9,
+                        "y": 112.3
+                    },
+                    "uuid": "2786f89b-e8b8-4f77-ac41-84309b8b596f"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 186.9,
+                        "y": 113.0
+                    },
+                    "uuid": "b3fc4d4e-0e3b-4d71-b4e9-6b94f1bc615c"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [GND] on L1_RF_RO4350B - L4_DRIVERS_POWER",
+                    "pos": {
+                        "x": 186.9,
+                        "y": 113.7
+                    },
+                    "uuid": "2d39a496-378e-4879-a3d4-c1e7849f4993"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 100.0
+                    },
+                    "uuid": "ae2abef1-2342-4dec-b28a-4d0fb23b850d"
+                },
+                {
+                    "description": "Value field of J1 (SMA_18GHz)",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 129.5
+                    },
+                    "uuid": "c6b9bef8-35e3-45e6-81e8-694e70b7af32"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Footprint 'SMA_Amphenol_132289_EdgeMount' does not match copy in library 'Connector_Coaxial'.",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 128.0
+                    },
+                    "uuid": "77684363-14fd-4113-9d63-fc8d12bc1d8c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'SMA_Amphenol_132289_EdgeMount' does not match copy in library 'Connector_Coaxial'.",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 212.0,
+                        "y": 128.0
+                    },
+                    "uuid": "a569befb-7a89-4d70-94d3-1ea79312a344"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'L_0402_1005Metric' does not match copy in library 'Inductor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint L_M1",
+                    "pos": {
+                        "x": 105.5,
+                        "y": 128.0
+                    },
+                    "uuid": "09746a60-d9b6-4163-beed-4007532c0af8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C_M1",
+                    "pos": {
+                        "x": 106.5,
+                        "y": 129.2
+                    },
+                    "uuid": "654c9af4-74ce-487a-b26e-886598ed0284"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'L_0402_1005Metric' does not match copy in library 'Inductor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint L_M2",
+                    "pos": {
+                        "x": 208.5,
+                        "y": 128.0
+                    },
+                    "uuid": "2e9e07bc-aba3-4c3b-b2ba-d4247ae0d740"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'C_0402_1005Metric' does not match copy in library 'Capacitor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint C_M2",
+                    "pos": {
+                        "x": 207.5,
+                        "y": 129.2
+                    },
+                    "uuid": "879c9db1-6d3a-4898-9469-32aaf1cfab17"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MACOM_1411_FlipChip' not found in library 'Diode_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 111.5,
+                        "y": 113.75
+                    },
+                    "uuid": "f46d0644-c8ab-4feb-96ac-2a4f62bf1ed9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'L_0402_1005Metric' does not match copy in library 'Inductor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint L_RF1",
+                    "pos": {
+                        "x": 111.5,
+                        "y": 136.65
+                    },
+                    "uuid": "c3d41560-efcb-4233-b295-152e10430804"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MACOM_1411_FlipChip' not found in library 'Diode_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 113.75
+                    },
+                    "uuid": "173a61e0-fed7-4cda-82b1-54038e6ef91c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'L_0402_1005Metric' does not match copy in library 'Inductor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint L_RF2",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 136.65
+                    },
+                    "uuid": "598ebb6f-01a8-4e16-bb47-e5347269dde3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MACOM_1411_FlipChip' not found in library 'Diode_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint D3",
+                    "pos": {
+                        "x": 137.5,
+                        "y": 113.75
+                    },
+                    "uuid": "ca85bca2-4771-4d78-938a-555975d90017"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'L_0402_1005Metric' does not match copy in library 'Inductor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint L_RF3",
+                    "pos": {
+                        "x": 137.5,
+                        "y": 136.65
+                    },
+                    "uuid": "4f471d69-03ee-47b0-b42d-aa474bc54c31"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MACOM_1411_FlipChip' not found in library 'Diode_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint D4",
+                    "pos": {
+                        "x": 150.5,
+                        "y": 113.75
+                    },
+                    "uuid": "f4b35d27-f51f-401b-ade6-a47daacc2cc4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'L_0402_1005Metric' does not match copy in library 'Inductor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint L_RF4",
+                    "pos": {
+                        "x": 150.5,
+                        "y": 136.65
+                    },
+                    "uuid": "c2f67ac5-fdf7-43db-9147-4ced0451d1ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MACOM_1411_FlipChip' not found in library 'Diode_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint D5",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 113.75
+                    },
+                    "uuid": "91a7cc47-5569-44a7-91d2-8ccc72acd71b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'L_0402_1005Metric' does not match copy in library 'Inductor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint L_RF5",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 136.65
+                    },
+                    "uuid": "a7112803-6b59-4ac9-8547-86312cccdebd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MACOM_1411_FlipChip' not found in library 'Diode_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint D6",
+                    "pos": {
+                        "x": 176.5,
+                        "y": 113.75
+                    },
+                    "uuid": "fa2531c6-8a45-4649-8879-0c2950c7d52d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'L_0402_1005Metric' does not match copy in library 'Inductor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint L_RF6",
+                    "pos": {
+                        "x": 176.5,
+                        "y": 136.65
+                    },
+                    "uuid": "30c7b8c1-1b20-49c9-bb53-fa7a2c9c32dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MACOM_1411_FlipChip' not found in library 'Diode_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint D7",
+                    "pos": {
+                        "x": 189.5,
+                        "y": 113.75
+                    },
+                    "uuid": "b1b5ce0e-c06c-4a16-8f20-a12a901b1783"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'L_0402_1005Metric' does not match copy in library 'Inductor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint L_RF7",
+                    "pos": {
+                        "x": 189.5,
+                        "y": 136.65
+                    },
+                    "uuid": "ce0ed804-0342-4574-9f32-092c94c79cd1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MACOM_1411_FlipChip' not found in library 'Diode_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint D8",
+                    "pos": {
+                        "x": 202.5,
+                        "y": 113.75
+                    },
+                    "uuid": "5451b617-b19c-44ca-a7ad-4be38540bb89"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'L_0402_1005Metric' does not match copy in library 'Inductor_SMD'.",
+            "items": [
+                {
+                    "description": "Footprint L_RF8",
+                    "pos": {
+                        "x": 202.5,
+                        "y": 136.65
+                    },
+                    "uuid": "ea79a415-2f02-492b-84d4-26bda564d731"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'QFN-56-1EP_8x8mm_P0.5mm_EP5.2x5.2mm' not found in library 'Package_DFN_QFN'.",
+            "items": [
+                {
+                    "description": "Footprint U1",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 113.0
+                    },
+                    "uuid": "85f5312b-fa5c-4429-84e8-33f9cac34f14"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.4x3.0mm' not found in library 'Package_SO'.",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 113.0
+                    },
+                    "uuid": "0659ab5e-abe3-4136-b5f3-73b3a0344f3b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.4x3.0mm' not found in library 'Package_SO'.",
+            "items": [
+                {
+                    "description": "Footprint U3",
+                    "pos": {
+                        "x": 158.0,
+                        "y": 113.0
+                    },
+                    "uuid": "634a5b20-1b70-4856-8125-cf374028efe3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.4x3.0mm' not found in library 'Package_SO'.",
+            "items": [
+                {
+                    "description": "Footprint U4",
+                    "pos": {
+                        "x": 172.0,
+                        "y": 113.0
+                    },
+                    "uuid": "b866cba5-ec2f-4726-9b2d-9531819a0459"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.4x3.0mm' not found in library 'Package_SO'.",
+            "items": [
+                {
+                    "description": "Footprint U5",
+                    "pos": {
+                        "x": 186.0,
+                        "y": 113.0
+                    },
+                    "uuid": "a356b9c5-e048-473d-9a66-1b2be0fdc187"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'DFN-10-1EP_3x3mm' not found in library 'Package_DFN_QFN'.",
+            "items": [
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 110.0
+                    },
+                    "uuid": "e9b10e42-4e36-4938-9214-add8a0826e71"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Footprint 'DFN-10-1EP_3x3mm' not found in library 'Package_DFN_QFN'.",
+            "items": [
+                {
+                    "description": "Footprint U7",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 118.0
+                    },
+                    "uuid": "f68fada5-83d5-46b7-9032-fe195804b98b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J1",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 126.5
+                    },
+                    "uuid": "be365e98-4950-4e57-aac3-28e75f123a9f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Value field of J1 (SMA_18GHz)",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 129.5
+                    },
+                    "uuid": "c6b9bef8-35e3-45e6-81e8-694e70b7af32"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J2",
+                    "pos": {
+                        "x": 212.0,
+                        "y": 126.5
+                    },
+                    "uuid": "e9eebd4d-2040-4967-bfb0-7049537e6cac"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Value field of J2 (SMA_18GHz)",
+                    "pos": {
+                        "x": 212.0,
+                        "y": 129.5
+                    },
+                    "uuid": "1f178012-693a-483a-9ea7-d2118612ed20"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Value field of L_M1 (2.7nH)",
+                    "pos": {
+                        "x": 105.5,
+                        "y": 129.5
+                    },
+                    "uuid": "343f4a38-8cfe-4c0b-80dd-c993e4402c2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C_M1",
+                    "pos": {
+                        "x": 106.5,
+                        "y": 127.7
+                    },
+                    "uuid": "32f1e4bc-1dbc-4f3b-b799-491e281bd88c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Value field of L_M2 (2.7nH)",
+                    "pos": {
+                        "x": 208.5,
+                        "y": 129.5
+                    },
+                    "uuid": "506d9ac9-c6cf-480d-90c5-3acf9421d4dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C_M2",
+                    "pos": {
+                        "x": 207.5,
+                        "y": 127.7
+                    },
+                    "uuid": "c54e6e10-93e7-4cfb-a35c-134e6d4d8f71"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 111.5
+                    },
+                    "uuid": "56a0fc80-b833-431f-8fbd-7751a207ca2e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Value field of U1 (AD9959BCPZ)",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 114.5
+                    },
+                    "uuid": "a56ae6b2-b345-4960-a65e-912952846e36"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U2",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 111.5
+                    },
+                    "uuid": "b57cb6ce-df10-4017-9869-bcda62d34b92"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Value field of U2 (THS3491IDDAR)",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 114.5
+                    },
+                    "uuid": "89c700f0-b620-4eec-8d53-28d1e58ac0e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U3",
+                    "pos": {
+                        "x": 158.0,
+                        "y": 111.5
+                    },
+                    "uuid": "8e194382-4e7a-4967-b372-a3f9fc31c2a2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Value field of U3 (THS3491IDDAR)",
+                    "pos": {
+                        "x": 158.0,
+                        "y": 114.5
+                    },
+                    "uuid": "dbaf472b-23e5-4504-a1ca-219c3fe2bec6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U4",
+                    "pos": {
+                        "x": 172.0,
+                        "y": 111.5
+                    },
+                    "uuid": "a27fbaa1-fca0-45ed-9284-b3b60b339712"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Value field of U4 (THS3491IDDAR)",
+                    "pos": {
+                        "x": 172.0,
+                        "y": 114.5
+                    },
+                    "uuid": "f04c29a0-1dbb-41ac-93d2-f4e275bfe8d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U5",
+                    "pos": {
+                        "x": 186.0,
+                        "y": 111.5
+                    },
+                    "uuid": "fee4999a-57e4-446d-803d-a7799676c943"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Value field of U5 (THS3491IDDAR)",
+                    "pos": {
+                        "x": 186.0,
+                        "y": 114.5
+                    },
+                    "uuid": "c0d503b2-990c-4d4e-897d-c94b9859144c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U6",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 108.5
+                    },
+                    "uuid": "a1d0cc3e-079a-4c26-8297-efaf625130e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Value field of U6 (TPS7A4700)",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 111.5
+                    },
+                    "uuid": "38ccea84-c821-4f36-8363-addeacf6611b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U7",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 116.5
+                    },
+                    "uuid": "fd7be6c6-0c25-418a-8b90-4df94b5c6c87"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Value field of U7 (LT3045_3V3)",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 119.5
+                    },
+                    "uuid": "1e4d274a-c27d-4777-8300-1f958648800e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Value field of L_M1 (2.7nH)",
+                    "pos": {
+                        "x": 105.5,
+                        "y": 129.5
+                    },
+                    "uuid": "343f4a38-8cfe-4c0b-80dd-c993e4402c2f"
+                },
+                {
+                    "description": "Value field of J1 (SMA_18GHz)",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 129.5
+                    },
+                    "uuid": "c6b9bef8-35e3-45e6-81e8-694e70b7af32"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Value field of D1 (MAVR-000120-14110P)",
+                    "pos": {
+                        "x": 111.5,
+                        "y": 115.25
+                    },
+                    "uuid": "4b6c8264-77b9-4df1-a2ad-f68ad8aee67d"
+                },
+                {
+                    "description": "Value field of D2 (MAVR-000120-14110P)",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 115.25
+                    },
+                    "uuid": "adcaa9d2-04f1-4998-8e91-3dfc6299888f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Value field of J2 (SMA_18GHz)",
+                    "pos": {
+                        "x": 212.0,
+                        "y": 129.5
+                    },
+                    "uuid": "1f178012-693a-483a-9ea7-d2118612ed20"
+                },
+                {
+                    "description": "Value field of L_M2 (2.7nH)",
+                    "pos": {
+                        "x": 208.5,
+                        "y": 129.5
+                    },
+                    "uuid": "506d9ac9-c6cf-480d-90c5-3acf9421d4dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Value field of D7 (MAVR-000120-14110P)",
+                    "pos": {
+                        "x": 189.5,
+                        "y": 115.25
+                    },
+                    "uuid": "7eea070a-b79e-4f8d-8af4-eb2bc70c17a4"
+                },
+                {
+                    "description": "Value field of D6 (MAVR-000120-14110P)",
+                    "pos": {
+                        "x": 176.5,
+                        "y": 115.25
+                    },
+                    "uuid": "994637cd-8b99-486f-a4d8-45e3d6754fdb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Value field of D8 (MAVR-000120-14110P)",
+                    "pos": {
+                        "x": 202.5,
+                        "y": 115.25
+                    },
+                    "uuid": "6e02330d-350e-40e4-841d-f684e9c9823d"
+                },
+                {
+                    "description": "Value field of D7 (MAVR-000120-14110P)",
+                    "pos": {
+                        "x": 189.5,
+                        "y": 115.25
+                    },
+                    "uuid": "7eea070a-b79e-4f8d-8af4-eb2bc70c17a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Value field of D3 (MAVR-000120-14110P)",
+                    "pos": {
+                        "x": 137.5,
+                        "y": 115.25
+                    },
+                    "uuid": "4d3bc4f7-039c-4d9b-99f6-5aa40f1f3cc2"
+                },
+                {
+                    "description": "Value field of D2 (MAVR-000120-14110P)",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 115.25
+                    },
+                    "uuid": "adcaa9d2-04f1-4998-8e91-3dfc6299888f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Value field of D3 (MAVR-000120-14110P)",
+                    "pos": {
+                        "x": 137.5,
+                        "y": 115.25
+                    },
+                    "uuid": "4d3bc4f7-039c-4d9b-99f6-5aa40f1f3cc2"
+                },
+                {
+                    "description": "Value field of D4 (MAVR-000120-14110P)",
+                    "pos": {
+                        "x": 150.5,
+                        "y": 115.25
+                    },
+                    "uuid": "c7b1c15a-ba68-4826-ba10-af92d7c8e1a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Value field of D5 (MAVR-000120-14110P)",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 115.25
+                    },
+                    "uuid": "6d9715df-2f6c-4f92-9f9d-2272d68cac96"
+                },
+                {
+                    "description": "Value field of D4 (MAVR-000120-14110P)",
+                    "pos": {
+                        "x": 150.5,
+                        "y": 115.25
+                    },
+                    "uuid": "c7b1c15a-ba68-4826-ba10-af92d7c8e1a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen overlap",
+            "items": [
+                {
+                    "description": "Value field of D5 (MAVR-000120-14110P)",
+                    "pos": {
+                        "x": 163.5,
+                        "y": 115.25
+                    },
+                    "uuid": "6d9715df-2f6c-4f92-9f9d-2272d68cac96"
+                },
+                {
+                    "description": "Value field of D6 (MAVR-000120-14110P)",
+                    "pos": {
+                        "x": 176.5,
+                        "y": 115.25
+                    },
+                    "uuid": "994637cd-8b99-486f-a4d8-45e3d6754fdb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 111.5
+                    },
+                    "uuid": "56a0fc80-b833-431f-8fbd-7751a207ca2e"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "Value field of U1 (AD9959BCPZ)",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 114.5
+                    },
+                    "uuid": "a56ae6b2-b345-4960-a65e-912952846e36"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "Reference field of U2",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 111.5
+                    },
+                    "uuid": "b57cb6ce-df10-4017-9869-bcda62d34b92"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "Value field of U2 (THS3491IDDAR)",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 114.5
+                    },
+                    "uuid": "89c700f0-b620-4eec-8d53-28d1e58ac0e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "Reference field of U3",
+                    "pos": {
+                        "x": 158.0,
+                        "y": 111.5
+                    },
+                    "uuid": "8e194382-4e7a-4967-b372-a3f9fc31c2a2"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "Value field of U3 (THS3491IDDAR)",
+                    "pos": {
+                        "x": 158.0,
+                        "y": 114.5
+                    },
+                    "uuid": "dbaf472b-23e5-4504-a1ca-219c3fe2bec6"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "Reference field of U4",
+                    "pos": {
+                        "x": 172.0,
+                        "y": 111.5
+                    },
+                    "uuid": "a27fbaa1-fca0-45ed-9284-b3b60b339712"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "Value field of U4 (THS3491IDDAR)",
+                    "pos": {
+                        "x": 172.0,
+                        "y": 114.5
+                    },
+                    "uuid": "f04c29a0-1dbb-41ac-93d2-f4e275bfe8d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "Reference field of U5",
+                    "pos": {
+                        "x": 186.0,
+                        "y": 111.5
+                    },
+                    "uuid": "fee4999a-57e4-446d-803d-a7799676c943"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "Value field of U5 (THS3491IDDAR)",
+                    "pos": {
+                        "x": 186.0,
+                        "y": 114.5
+                    },
+                    "uuid": "c0d503b2-990c-4d4e-897d-c94b9859144c"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "Reference field of U6",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 108.5
+                    },
+                    "uuid": "a1d0cc3e-079a-4c26-8297-efaf625130e7"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "Value field of U6 (TPS7A4700)",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 111.5
+                    },
+                    "uuid": "38ccea84-c821-4f36-8363-addeacf6611b"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "Reference field of U7",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 116.5
+                    },
+                    "uuid": "fd7be6c6-0c25-418a-8b90-4df94b5c6c87"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "Value field of U7 (LT3045_3V3)",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 119.5
+                    },
+                    "uuid": "1e4d274a-c27d-4777-8300-1f958648800e"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        }
+    ]
+}

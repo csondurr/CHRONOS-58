@@ -1,0 +1,5 @@
+(kicad_sch (version 20250114) (generator "chronos58_v3_builder")
+  (uuid "ebce9b47-6d05-4703-a907-2c8c6bfcd1f8")
+  (paper "A4")
+  (title_block (title "CHRONOS-58 v3.0 — 5.80 GHz STM-LWA") (rev "3.0"))
+)
