@@ -26,7 +26,7 @@ define STM_Rev4_Core (p1_50 p2_50)
 
     SnP:X_CST rf1 rf2 v1 v2 v3 v4 v5 v6 v7 v8 0 \
         NumPorts=10 \
-        File="d:/AI-Workspace/Projects/STM_NonReciprocal_Antenna_5p8GHz/cst/stm_lwa_rev4_passive.s10p" \
+        File="../CST/stm_lwa_rev4_passive.s10p" \
         Type="touchstone" InterpMode="linear" InterpDom="ri" CheckPassivity=yes
 
     L:Ls1 v1 d1 L=0.45 nH
